@@ -1,0 +1,9 @@
+{
+  "title":"Daylight",
+  "author":"Walden",
+  "version":"1.0",
+  "icons":[
+    {"file":"sun.png","targets":["org.example.sun","org.example.sun.MainActivity"]},
+    {"file":"moon.png","targets":["org.example.moon"]}
+  ]
+}
