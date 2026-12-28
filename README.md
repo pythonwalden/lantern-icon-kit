@@ -1,6 +1,6 @@
-# 花灯图标工具 · Lantern Icon Kit
+<img src="docs/project-cover.png" width="100%" alt="花灯图标工具 · Lantern Icon Kit">
 
-**将一组 PNG 和包名映射表打包为 HWT 图标实验包的 Python 命令行工具。**
+**根据 PNG 文件和包名映射表构建 HWT 图标实验包。**
 
 同一张图标可以关联多个应用或 Activity。[打包脚本](pack.py) 检查来源路径、目标重名和图片尺寸，在内存中构建图标压缩包，最后写入 HWT 文件。目标文件已存在时会停止，避免覆盖之前的构建结果。
 
